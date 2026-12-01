@@ -1,7 +1,5 @@
 # Signal Ledger — A Tiny Trust Layer for Product Analytics
 
-**A small, portfolio-ready dbt project that makes product metrics explainable, testable, and safer to use in AI-assisted analysis.**
-
 Signal Ledger is a fictional product-analytics project built on synthetic data. It demonstrates how an analytics engineer can turn raw app events into documented metrics with explicit definitions, data tests, and a simple metric contract.
 
 > This is an original portfolio exercise, not a claim that no similar project exists. The sample data is synthetic and does not represent any real company or users.
